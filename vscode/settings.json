@@ -5,6 +5,8 @@
   "editor.fontLigatures": true,
   "editor.minimap.enabled": false,
   "editor.mouseWheelZoom": true,
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
   "terminal.integrated.defaultLocation": "editor",
   "vim.handleKeys": {
     "<C-b>": false,
@@ -39,4 +41,3 @@
   "workbench.editor.enablePreview": false,
   "workbench.editor.showTabs": "single"
 }
-

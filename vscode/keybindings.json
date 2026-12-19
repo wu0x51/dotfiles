@@ -1,11 +1,11 @@
 // Place your key bindings in this file to override the defaults
 [
   {
-    "key": "alt+=",
+    "key": "shift+alt+=",
     "command": "workbench.action.splitEditor"
   },
   {
-    "key": "alt+-",
+    "key": "shift+alt+-",
     "command": "workbench.action.splitEditorDown"
   },
   {
